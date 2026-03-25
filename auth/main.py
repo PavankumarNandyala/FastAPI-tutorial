@@ -5,10 +5,8 @@ from fastapi.security import OAuth2PasswordRequestForm, OAuth2PasswordBearer
 from jose import JWTError, jwt
 from sqlalchemy.orm import Session
 
-import models
-import schemas
-import utils
-from auth_database import get_db
+from auth import models,schemas,utils
+from auth.auth_database import get_db
 
 SECRET_KEY = "WAGV70MZcyYMCrG5iWAkB0zTXgYUhD2OtUMKPbb1dGc"
 ALGORITHM = "HS256"

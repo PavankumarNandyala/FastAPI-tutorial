@@ -1,5 +1,5 @@
 from sqlalchemy import Column, String, Integer
-from auth_database import Base
+from auth.auth_database import Base
 
 
 class User(Base):

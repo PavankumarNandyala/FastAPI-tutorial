@@ -1,5 +1,5 @@
-from auth_database import engine, Base
-import models
+from auth.auth_database import engine, Base
+from auth import models
 
 Base.metadata.create_all(bind=engine)
 print("Tables created successfully")
